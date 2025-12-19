@@ -6,9 +6,10 @@ A research framework for evaluating speech transcription quality and its impact 
 
 ## Research Questions
 
-1. How do different STT models compare in transcription accuracy?
-2. What is the relationship between transcription error rates and topic quality?
-3. Which error types (insertion/deletion/substitution) most affect topic coherence?
+1. How do different STT models compare with respect to transcription accuracy and processing efficiency?
+2. To what extent do transcription errors affect the coherence, stability, and interpretability of topic modeling applied to spoken content?
+3. Which combinations of STT and topic modeling methods provide the most effective balance between accuracy, interpretability, and computational cost for different application scenarios?
+
 
 The framework evaluates across a 3x2 matrix: 3 STT models x 2 speech types (clean vs spontaneous).
 
